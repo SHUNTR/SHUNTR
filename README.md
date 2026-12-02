@@ -11,7 +11,6 @@ I also build tools to automate things I would rather not do twice.
 **Frontend**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=E6EDF3)
-![React](https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=E6EDF3)
 ![Vue.js](https://img.shields.io/badge/Vue.js-21262D?style=flat-square&logo=vuedotjs&logoColor=E6EDF3)
 ![Nuxt](https://img.shields.io/badge/Nuxt-21262D?style=flat-square&logo=nuxt&logoColor=E6EDF3)
 ![SCSS](https://img.shields.io/badge/SCSS-21262D?style=flat-square&logo=sass&logoColor=E6EDF3)
