@@ -1,27 +1,50 @@
-![Header](https://github.com/SHUNTR/SHUNTR/blob/main/assets/banner.png)
+![SHUNTR — Full-Stack Developer](./assets/banner.svg)
 
-## Trying to be a good web developer.
-#### The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can't achieve it.
+## About
 
+I build web applications and the systems behind them, from the browser to the database. Most of my work is in TypeScript.
 
-### Some stats
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=shuntr&theme=radical&show_icons=true)
+I also build tools to automate things I would rather not do twice.
 
-### Languages and Tools
-![CSS](https://img.shields.io/badge/CSS-ff014f?style=for-the-badge&logo=CSS)
-![SCSS](https://img.shields.io/badge/SCSS-ff014f?style=for-the-badge&logo=SCSS)
-![JS](https://img.shields.io/badge/JS-ff014f?style=for-the-badge&logo=JavaScript)
-![TS](https://img.shields.io/badge/TS-ff014f?style=for-the-badge&logo=TypeScript)
-![HTML](https://img.shields.io/badge/HTML-ff014f?style=for-the-badge&logo=HTML)
-![SQL](https://img.shields.io/badge/SQL-ff014f?style=for-the-badge&logo=)
-![Jquery](https://img.shields.io/badge/Jquery-ff014f?style=for-the-badge&logo=Jquery)
-![PHP](https://img.shields.io/badge/PHP-ff014f?style=for-the-badge&logo=php)
-![VueJs](https://img.shields.io/badge/Vue-ff014f?style=for-the-badge&logo=Vue)
-![Docker](https://img.shields.io/badge/Docker-ff014f?style=for-the-badge&logo=Docker)
+## Tech Stack
 
-### Follow me
-[![VK](https://img.shields.io/badge/VK-ff014f?style=for-the-badge&logo=VK)](https://vk.com/shuntrs)
-[![Telegram](https://img.shields.io/badge/Telegram-ff014f?style=for-the-badge&logo=telegram)](https://t.me/SHUNTRWEB)
+**Frontend**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=E6EDF3)
+![React](https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=E6EDF3)
+![Vue.js](https://img.shields.io/badge/Vue.js-21262D?style=flat-square&logo=vuedotjs&logoColor=E6EDF3)
+![Nuxt](https://img.shields.io/badge/Nuxt-21262D?style=flat-square&logo=nuxt&logoColor=E6EDF3)
+![SCSS](https://img.shields.io/badge/SCSS-21262D?style=flat-square&logo=sass&logoColor=E6EDF3)
 
+**Backend**
 
+![Node.js](https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=E6EDF3)
+![Bun](https://img.shields.io/badge/Bun-21262D?style=flat-square&logo=bun&logoColor=E6EDF3)
+![ElysiaJS](https://img.shields.io/badge/ElysiaJS-21262D?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-21262D?style=flat-square)
+
+**Database**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=E6EDF3)
+![Prisma](https://img.shields.io/badge/Prisma-21262D?style=flat-square&logo=prisma&logoColor=E6EDF3)
+![SQL](https://img.shields.io/badge/SQL-21262D?style=flat-square)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=E6EDF3)
+![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=E6EDF3)
+![Vite](https://img.shields.io/badge/Vite-21262D?style=flat-square&logo=vite&logoColor=E6EDF3)
+![Jest](https://img.shields.io/badge/Jest-21262D?style=flat-square&logo=jest&logoColor=E6EDF3)
+
+## Development Activity
+
+<img
+  src="./profile-3d-contrib/development-activity.svg"
+  width="100%"
+  alt="Development Activity"
+/>
+
+## Connect
+
+[![Telegram](https://img.shields.io/badge/Telegram-21262D?style=flat-square&logo=telegram&logoColor=E6EDF3)](https://t.me/SHUNTRWEB)
+[![VK](https://img.shields.io/badge/VK-21262D?style=flat-square&logo=vk&logoColor=E6EDF3)](https://vk.com/shuntrs)
