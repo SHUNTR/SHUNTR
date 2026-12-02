@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "development-activity.svg",
+  "backgroundColor": "#0D1117",
+  "foregroundColor": "#E6EDF3",
+  "strongColor": "#FF014F",
+  "weakColor": "#8B949E",
+  "radarColor": "#FF014F",
+  "growingAnimation": false,
+  "contribColors": ["#21262D", "#500D25", "#8C1238", "#C91746", "#FF014F"]
+}
