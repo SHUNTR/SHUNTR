@@ -35,6 +35,7 @@ I also build tools to automate things I would rather not do twice.
 ![Vite](https://img.shields.io/badge/Vite-21262D?style=flat-square&logo=vite&logoColor=E6EDF3)
 ![Jest](https://img.shields.io/badge/Jest-21262D?style=flat-square&logo=jest&logoColor=E6EDF3)
 
+
 ## Development Activity
 
 <img
